@@ -1,1 +1,1 @@
-Welcome to the NexcordPlus wiki!
+page could not load
