@@ -2,7 +2,7 @@
 > The tool owner is NOT responsible for any damage, misuse, bans, or consequences.
 > By using this tool, you accept full responsibility.
 
-> 1. **Visit the official White House Discord server:** [discord.gg/DbNQgMWJ8G](https://discord.gg/DbNQgMWJ8G)
+> 1. **Visit the official [White House](https://discord.gg/DbNQgMWJ8G) server:**
 > 2. **Open a Nexcord key ticket** in the appropriate channel
 > 3. **Pay** with your preferred method (Paysafe cards, Amazon cards, PayPal, etc.)
 > 4. **Important:** License keys are sold **exclusively** through The White House Discord server
