@@ -1,6 +1,15 @@
 # Purchase Your First License Key
 
-NexcordPlus and the development of this tool are proudly supported by **The White House** — a group founded and owned by Nexoo.
+NexcordPlus and the development of this tool are proudly 
+supported by **The White House** — a group founded and owned by Nexoo.
+
+## How to Purchase a Key
+To purchase a license key for NexcordPlus:
+
+1. **Visit the official wh discord server:** [doxbin.com/user/nexooo](https://doxbin.com/user/nexooo)
+2. There you will find detailed information about purchasing a license key.
+3. **Important:** License keys are sold exclusively through **The White House Discord server**.
+4. Join our Discord server using the link above and navigate to the appropriate channels for purchasing instructions.
 
 ## About The White House
 The White House is a dedicated community and development group where Nexoo creates and shares various tools and utilities for our members. Our offerings include:
@@ -15,14 +24,6 @@ All tools are coded and maintained by Nexoo for the benefit of our community.
 ## Join Our Community
 Become a part of The White House to stay updated, get support, and access exclusive tools:
 [Join The White House Discord](https://discord.gg/DbNQgMWJ8G)
-
-## How to Purchase a Key
-To purchase a license key for NexcordPlus:
-
-1. **Visit our official DoxBin profile:** [doxbin.com/user/nexooo](https://doxbin.com/user/nexooo)
-2. There you will find detailed information about purchasing a license key.
-3. **Important:** License keys are sold exclusively through **The White House Discord server**.
-4. Join our Discord server using the link above and navigate to the appropriate channels for purchasing instructions.
 
 ## Important Notes
 - All key purchases are handled directly within The White House Discord community.
