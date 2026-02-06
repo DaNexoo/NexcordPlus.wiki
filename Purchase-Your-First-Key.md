@@ -7,5 +7,7 @@
 > 3. **Pay** with your preferred method (Paysafe cards, Amazon cards, PayPal, etc.)
 > 4. **Important:** License keys are sold **exclusively** through The [White House](https://discord.gg/DbNQgMWJ8G) Discord server
 
+https://files.catbox.moe/8noum9.png
+
 > **Note:** This project is developed and maintained by
 > [The White House](https://discord.gg/DbNQgMWJ8G), the official community and creator of Nexcord.
